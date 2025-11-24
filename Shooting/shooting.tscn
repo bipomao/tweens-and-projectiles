@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://df455key8f276"]
+
+[ext_resource type="Texture2D" uid="uid://bby6qphrlhm5k" path="res://icon.svg" id="1_ifrtj"]
+[ext_resource type="Script" uid="uid://ccbsq0jswmn2x" path="res://Shooting/player.gd" id="1_lbosk"]
+
+[node name="Shooting" type="Node2D"]
+
+[node name="Player" type="Node2D" parent="."]
+script = ExtResource("1_lbosk")
+
+[node name="Sprite" type="Sprite2D" parent="Player"]
+position = Vector2(515, 527)
+texture = ExtResource("1_ifrtj")
+
+[node name="Marker2D" type="Marker2D" parent="Player"]

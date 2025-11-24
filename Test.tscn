@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://d3k58dyt22oco"]
+
+[ext_resource type="Texture2D" uid="uid://bby6qphrlhm5k" path="res://icon.svg" id="1_myinc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_njov2"]
+
+[node name="Test" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+position = Vector2(216, 114)
+motion_mode = 1
+slide_on_ceiling = false
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+texture = ExtResource("1_myinc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+shape = SubResource("CircleShape2D_njov2")
